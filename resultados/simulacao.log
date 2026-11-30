@@ -1,54 +1,102 @@
-2026-11-30 17:10:18 bits=1000000 seed=42 Eb/N0 de 0 a 12 dB mensagem='Redes de Computadores - transmissao digital com Manchester, BPSK e QPSK'
-2026-11-30 17:10:18 BPSK              Eb/N0=  0.0 dB erros=  78838 BER=7.884e-02 teorica=7.865e-02 invalidos=0
-2026-11-30 17:10:18 BPSK              Eb/N0=  1.0 dB erros=  56270 BER=5.627e-02 teorica=5.628e-02 invalidos=0
-2026-11-30 17:10:18 BPSK              Eb/N0=  2.0 dB erros=  37403 BER=3.740e-02 teorica=3.751e-02 invalidos=0
-2026-11-30 17:10:18 BPSK              Eb/N0=  3.0 dB erros=  23007 BER=2.301e-02 teorica=2.288e-02 invalidos=0
-2026-11-30 17:10:18 BPSK              Eb/N0=  4.0 dB erros=  12586 BER=1.259e-02 teorica=1.250e-02 invalidos=0
-2026-11-30 17:10:18 BPSK              Eb/N0=  5.0 dB erros=   6063 BER=6.063e-03 teorica=5.954e-03 invalidos=0
-2026-11-30 17:10:18 BPSK              Eb/N0=  6.0 dB erros=   2405 BER=2.405e-03 teorica=2.388e-03 invalidos=0
-2026-11-30 17:10:18 BPSK              Eb/N0=  7.0 dB erros=    803 BER=8.030e-04 teorica=7.727e-04 invalidos=0
-2026-11-30 17:10:18 BPSK              Eb/N0=  8.0 dB erros=    194 BER=1.940e-04 teorica=1.909e-04 invalidos=0
-2026-11-30 17:10:18 BPSK              Eb/N0=  9.0 dB erros=     32 BER=3.200e-05 teorica=3.363e-05 invalidos=0
-2026-11-30 17:10:18 BPSK              Eb/N0= 10.0 dB erros=      8 BER=8.000e-06 teorica=3.872e-06 invalidos=0
-2026-11-30 17:10:18 BPSK              Eb/N0= 11.0 dB erros=      2 BER=2.000e-06 teorica=2.613e-07 invalidos=0
-2026-11-30 17:10:19 BPSK              Eb/N0= 12.0 dB erros=      0 BER=0.000e+00 teorica=9.006e-09 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0=  0.0 dB erros=  78153 BER=7.815e-02 teorica=7.865e-02 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0=  1.0 dB erros=  56133 BER=5.613e-02 teorica=5.628e-02 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0=  2.0 dB erros=  37508 BER=3.751e-02 teorica=3.751e-02 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0=  3.0 dB erros=  22605 BER=2.261e-02 teorica=2.288e-02 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0=  4.0 dB erros=  12541 BER=1.254e-02 teorica=1.250e-02 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0=  5.0 dB erros=   5970 BER=5.970e-03 teorica=5.954e-03 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0=  6.0 dB erros=   2346 BER=2.346e-03 teorica=2.388e-03 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0=  7.0 dB erros=    787 BER=7.870e-04 teorica=7.727e-04 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0=  8.0 dB erros=    195 BER=1.950e-04 teorica=1.909e-04 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0=  9.0 dB erros=     40 BER=4.000e-05 teorica=3.363e-05 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0= 10.0 dB erros=      5 BER=5.000e-06 teorica=3.872e-06 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0= 11.0 dB erros=      0 BER=0.000e+00 teorica=2.613e-07 invalidos=0
-2026-11-30 17:10:19 QPSK              Eb/N0= 12.0 dB erros=      0 BER=0.000e+00 teorica=9.006e-09 invalidos=0
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0=  0.0 dB erros=  78873 BER=7.887e-02 teorica=7.865e-02 invalidos=266938
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0=  1.0 dB erros=  56006 BER=5.601e-02 teorica=5.628e-02 invalidos=227217
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0=  2.0 dB erros=  37739 BER=3.774e-02 teorica=3.751e-02 invalidos=186635
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0=  3.0 dB erros=  22845 BER=2.285e-02 teorica=2.288e-02 invalidos=145385
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0=  4.0 dB erros=  12682 BER=1.268e-02 teorica=1.250e-02 invalidos=106630
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0=  5.0 dB erros=   5953 BER=5.953e-03 teorica=5.954e-03 invalidos=72659
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0=  6.0 dB erros=   2445 BER=2.445e-03 teorica=2.388e-03 invalidos=45458
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0=  7.0 dB erros=    763 BER=7.630e-04 teorica=7.727e-04 invalidos=24619
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0=  8.0 dB erros=    178 BER=1.780e-04 teorica=1.909e-04 invalidos=12036
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0=  9.0 dB erros=     37 BER=3.700e-05 teorica=3.363e-05 invalidos=4822
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0= 10.0 dB erros=      5 BER=5.000e-06 teorica=3.872e-06 invalidos=1583
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0= 11.0 dB erros=      1 BER=1.000e-06 teorica=2.613e-07 invalidos=409
-2026-11-30 17:10:19 BPSK + Manchester Eb/N0= 12.0 dB erros=      0 BER=0.000e+00 teorica=9.006e-09 invalidos=64
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0=  0.0 dB erros=  78972 BER=7.897e-02 teorica=7.865e-02 invalidos=267507
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0=  1.0 dB erros=  56182 BER=5.618e-02 teorica=5.628e-02 invalidos=227194
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0=  2.0 dB erros=  37200 BER=3.720e-02 teorica=3.751e-02 invalidos=186247
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0=  3.0 dB erros=  22840 BER=2.284e-02 teorica=2.288e-02 invalidos=145012
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0=  4.0 dB erros=  12468 BER=1.247e-02 teorica=1.250e-02 invalidos=106808
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0=  5.0 dB erros=   5876 BER=5.876e-03 teorica=5.954e-03 invalidos=72474
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0=  6.0 dB erros=   2379 BER=2.379e-03 teorica=2.388e-03 invalidos=45165
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0=  7.0 dB erros=    804 BER=8.040e-04 teorica=7.727e-04 invalidos=24724
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0=  8.0 dB erros=    186 BER=1.860e-04 teorica=1.909e-04 invalidos=11700
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0=  9.0 dB erros=     39 BER=3.900e-05 teorica=3.363e-05 invalidos=4887
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0= 10.0 dB erros=      5 BER=5.000e-06 teorica=3.872e-06 invalidos=1612
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0= 11.0 dB erros=      0 BER=0.000e+00 teorica=2.613e-07 invalidos=389
-2026-11-30 17:10:19 QPSK + Manchester Eb/N0= 12.0 dB erros=      0 BER=0.000e+00 teorica=9.006e-09 invalidos=63
-2026-11-30 17:10:34 tempo total 15.6 s
+2026-11-30 18:14:50 bits=4000000 seed=43 Eb/N0 de 0 a 12 dB mensagem='Redes de Computadores - transmissao digital com Manchester, BPSK e QPSK'
+2026-11-30 18:14:50 BPSK              Eb/N0=  0.0 dB erros= 315223 BER=7.881e-02 teorica=7.865e-02 invalidos=0
+2026-11-30 18:14:50 BPSK              Eb/N0=  0.5 dB erros= 268120 BER=6.703e-02 teorica=6.707e-02 invalidos=0
+2026-11-30 18:14:50 BPSK              Eb/N0=  1.0 dB erros= 224734 BER=5.618e-02 teorica=5.628e-02 invalidos=0
+2026-11-30 18:14:50 BPSK              Eb/N0=  1.5 dB erros= 185527 BER=4.638e-02 teorica=4.640e-02 invalidos=0
+2026-11-30 18:14:50 BPSK              Eb/N0=  2.0 dB erros= 150035 BER=3.751e-02 teorica=3.751e-02 invalidos=0
+2026-11-30 18:14:50 BPSK              Eb/N0=  2.5 dB erros= 118601 BER=2.965e-02 teorica=2.966e-02 invalidos=0
+2026-11-30 18:14:50 BPSK              Eb/N0=  3.0 dB erros=  91995 BER=2.300e-02 teorica=2.288e-02 invalidos=0
+2026-11-30 18:14:50 BPSK              Eb/N0=  3.5 dB erros=  68082 BER=1.702e-02 teorica=1.717e-02 invalidos=0
+2026-11-30 18:14:50 BPSK              Eb/N0=  4.0 dB erros=  50080 BER=1.252e-02 teorica=1.250e-02 invalidos=0
+2026-11-30 18:14:50 BPSK              Eb/N0=  4.5 dB erros=  35240 BER=8.810e-03 teorica=8.794e-03 invalidos=0
+2026-11-30 18:14:50 BPSK              Eb/N0=  5.0 dB erros=  23844 BER=5.961e-03 teorica=5.954e-03 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0=  5.5 dB erros=  15369 BER=3.842e-03 teorica=3.862e-03 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0=  6.0 dB erros=   9499 BER=2.375e-03 teorica=2.388e-03 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0=  6.5 dB erros=   5588 BER=1.397e-03 teorica=1.400e-03 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0=  7.0 dB erros=   3107 BER=7.767e-04 teorica=7.727e-04 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0=  7.5 dB erros=   1611 BER=4.028e-04 teorica=3.988e-04 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0=  8.0 dB erros=    738 BER=1.845e-04 teorica=1.909e-04 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0=  8.5 dB erros=    319 BER=7.975e-05 teorica=8.400e-05 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0=  9.0 dB erros=    143 BER=3.575e-05 teorica=3.363e-05 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0=  9.5 dB erros=     57 BER=1.425e-05 teorica=1.211e-05 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0= 10.0 dB erros=      7 BER=1.750e-06 teorica=3.872e-06 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0= 10.5 dB erros=      5 BER=1.250e-06 teorica=1.084e-06 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0= 11.0 dB erros=      1 BER=2.500e-07 teorica=2.613e-07 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0= 11.5 dB erros=      0 BER=0.000e+00 teorica=5.329e-08 invalidos=0
+2026-11-30 18:14:51 BPSK              Eb/N0= 12.0 dB erros=      0 BER=0.000e+00 teorica=9.006e-09 invalidos=0
+2026-11-30 18:14:51 QPSK              Eb/N0=  0.0 dB erros= 314758 BER=7.869e-02 teorica=7.865e-02 invalidos=0
+2026-11-30 18:14:51 QPSK              Eb/N0=  0.5 dB erros= 268210 BER=6.705e-02 teorica=6.707e-02 invalidos=0
+2026-11-30 18:14:51 QPSK              Eb/N0=  1.0 dB erros= 225091 BER=5.627e-02 teorica=5.628e-02 invalidos=0
+2026-11-30 18:14:51 QPSK              Eb/N0=  1.5 dB erros= 185302 BER=4.633e-02 teorica=4.640e-02 invalidos=0
+2026-11-30 18:14:51 QPSK              Eb/N0=  2.0 dB erros= 150607 BER=3.765e-02 teorica=3.751e-02 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  2.5 dB erros= 118207 BER=2.955e-02 teorica=2.966e-02 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  3.0 dB erros=  91592 BER=2.290e-02 teorica=2.288e-02 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  3.5 dB erros=  68794 BER=1.720e-02 teorica=1.717e-02 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  4.0 dB erros=  50258 BER=1.256e-02 teorica=1.250e-02 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  4.5 dB erros=  35084 BER=8.771e-03 teorica=8.794e-03 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  5.0 dB erros=  23930 BER=5.982e-03 teorica=5.954e-03 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  5.5 dB erros=  15563 BER=3.891e-03 teorica=3.862e-03 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  6.0 dB erros=   9563 BER=2.391e-03 teorica=2.388e-03 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  6.5 dB erros=   5585 BER=1.396e-03 teorica=1.400e-03 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  7.0 dB erros=   3117 BER=7.792e-04 teorica=7.727e-04 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  7.5 dB erros=   1618 BER=4.045e-04 teorica=3.988e-04 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  8.0 dB erros=    775 BER=1.937e-04 teorica=1.909e-04 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  8.5 dB erros=    376 BER=9.400e-05 teorica=8.400e-05 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  9.0 dB erros=    148 BER=3.700e-05 teorica=3.363e-05 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0=  9.5 dB erros=     55 BER=1.375e-05 teorica=1.211e-05 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0= 10.0 dB erros=     18 BER=4.500e-06 teorica=3.872e-06 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0= 10.5 dB erros=      6 BER=1.500e-06 teorica=1.084e-06 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0= 11.0 dB erros=      1 BER=2.500e-07 teorica=2.613e-07 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0= 11.5 dB erros=      0 BER=0.000e+00 teorica=5.329e-08 invalidos=0
+2026-11-30 18:14:52 QPSK              Eb/N0= 12.0 dB erros=      0 BER=0.000e+00 teorica=9.006e-09 invalidos=0
+2026-11-30 18:14:53 BPSK + Manchester Eb/N0=  0.0 dB erros= 314728 BER=7.868e-02 teorica=7.865e-02 invalidos=1067727
+2026-11-30 18:14:53 BPSK + Manchester Eb/N0=  0.5 dB erros= 268501 BER=6.713e-02 teorica=6.707e-02 invalidos=990828
+2026-11-30 18:14:53 BPSK + Manchester Eb/N0=  1.0 dB erros= 224851 BER=5.621e-02 teorica=5.628e-02 invalidos=910396
+2026-11-30 18:14:53 BPSK + Manchester Eb/N0=  1.5 dB erros= 184888 BER=4.622e-02 teorica=4.640e-02 invalidos=827766
+2026-11-30 18:14:53 BPSK + Manchester Eb/N0=  2.0 dB erros= 150482 BER=3.762e-02 teorica=3.751e-02 invalidos=746032
+2026-11-30 18:14:53 BPSK + Manchester Eb/N0=  2.5 dB erros= 119112 BER=2.978e-02 teorica=2.966e-02 invalidos=663070
+2026-11-30 18:14:53 BPSK + Manchester Eb/N0=  3.0 dB erros=  91292 BER=2.282e-02 teorica=2.288e-02 invalidos=580709
+2026-11-30 18:14:53 BPSK + Manchester Eb/N0=  3.5 dB erros=  68611 BER=1.715e-02 teorica=1.717e-02 invalidos=501611
+2026-11-30 18:14:54 BPSK + Manchester Eb/N0=  4.0 dB erros=  50072 BER=1.252e-02 teorica=1.250e-02 invalidos=425934
+2026-11-30 18:14:54 BPSK + Manchester Eb/N0=  4.5 dB erros=  35202 BER=8.800e-03 teorica=8.794e-03 invalidos=356162
+2026-11-30 18:14:54 BPSK + Manchester Eb/N0=  5.0 dB erros=  23836 BER=5.959e-03 teorica=5.954e-03 invalidos=290505
+2026-11-30 18:14:54 BPSK + Manchester Eb/N0=  5.5 dB erros=  15441 BER=3.860e-03 teorica=3.862e-03 invalidos=231592
+2026-11-30 18:14:54 BPSK + Manchester Eb/N0=  6.0 dB erros=   9680 BER=2.420e-03 teorica=2.388e-03 invalidos=179403
+2026-11-30 18:14:54 BPSK + Manchester Eb/N0=  6.5 dB erros=   5684 BER=1.421e-03 teorica=1.400e-03 invalidos=136067
+2026-11-30 18:14:54 BPSK + Manchester Eb/N0=  7.0 dB erros=   3093 BER=7.732e-04 teorica=7.727e-04 invalidos=99146
+2026-11-30 18:14:54 BPSK + Manchester Eb/N0=  7.5 dB erros=   1661 BER=4.152e-04 teorica=3.988e-04 invalidos=69917
+2026-11-30 18:14:55 BPSK + Manchester Eb/N0=  8.0 dB erros=    751 BER=1.878e-04 teorica=1.909e-04 invalidos=47955
+2026-11-30 18:14:55 BPSK + Manchester Eb/N0=  8.5 dB erros=    361 BER=9.025e-05 teorica=8.400e-05 invalidos=31057
+2026-11-30 18:14:55 BPSK + Manchester Eb/N0=  9.0 dB erros=    128 BER=3.200e-05 teorica=3.363e-05 invalidos=19177
+2026-11-30 18:14:55 BPSK + Manchester Eb/N0=  9.5 dB erros=     46 BER=1.150e-05 teorica=1.211e-05 invalidos=11312
+2026-11-30 18:14:55 BPSK + Manchester Eb/N0= 10.0 dB erros=     10 BER=2.500e-06 teorica=3.872e-06 invalidos=6311
+2026-11-30 18:14:55 BPSK + Manchester Eb/N0= 10.5 dB erros=      5 BER=1.250e-06 teorica=1.084e-06 invalidos=3225
+2026-11-30 18:14:55 BPSK + Manchester Eb/N0= 11.0 dB erros=      1 BER=2.500e-07 teorica=2.613e-07 invalidos=1583
+2026-11-30 18:14:55 BPSK + Manchester Eb/N0= 11.5 dB erros=      0 BER=0.000e+00 teorica=5.329e-08 invalidos=701
+2026-11-30 18:14:56 BPSK + Manchester Eb/N0= 12.0 dB erros=      0 BER=0.000e+00 teorica=9.006e-09 invalidos=266
+2026-11-30 18:14:56 QPSK + Manchester Eb/N0=  0.0 dB erros= 314491 BER=7.862e-02 teorica=7.865e-02 invalidos=1067332
+2026-11-30 18:14:56 QPSK + Manchester Eb/N0=  0.5 dB erros= 267864 BER=6.697e-02 teorica=6.707e-02 invalidos=991177
+2026-11-30 18:14:56 QPSK + Manchester Eb/N0=  1.0 dB erros= 225814 BER=5.645e-02 teorica=5.628e-02 invalidos=910844
+2026-11-30 18:14:56 QPSK + Manchester Eb/N0=  1.5 dB erros= 186001 BER=4.650e-02 teorica=4.640e-02 invalidos=828521
+2026-11-30 18:14:56 QPSK + Manchester Eb/N0=  2.0 dB erros= 150056 BER=3.751e-02 teorica=3.751e-02 invalidos=745604
+2026-11-30 18:14:56 QPSK + Manchester Eb/N0=  2.5 dB erros= 118325 BER=2.958e-02 teorica=2.966e-02 invalidos=662665
+2026-11-30 18:14:56 QPSK + Manchester Eb/N0=  3.0 dB erros=  91596 BER=2.290e-02 teorica=2.288e-02 invalidos=581743
+2026-11-30 18:14:56 QPSK + Manchester Eb/N0=  3.5 dB erros=  68434 BER=1.711e-02 teorica=1.717e-02 invalidos=502044
+2026-11-30 18:14:56 QPSK + Manchester Eb/N0=  4.0 dB erros=  50335 BER=1.258e-02 teorica=1.250e-02 invalidos=426343
+2026-11-30 18:14:56 QPSK + Manchester Eb/N0=  4.5 dB erros=  35002 BER=8.750e-03 teorica=8.794e-03 invalidos=355394
+2026-11-30 18:14:57 QPSK + Manchester Eb/N0=  5.0 dB erros=  23888 BER=5.972e-03 teorica=5.954e-03 invalidos=290433
+2026-11-30 18:14:57 QPSK + Manchester Eb/N0=  5.5 dB erros=  15480 BER=3.870e-03 teorica=3.862e-03 invalidos=231652
+2026-11-30 18:14:57 QPSK + Manchester Eb/N0=  6.0 dB erros=   9561 BER=2.390e-03 teorica=2.388e-03 invalidos=179220
+2026-11-30 18:14:57 QPSK + Manchester Eb/N0=  6.5 dB erros=   5581 BER=1.395e-03 teorica=1.400e-03 invalidos=135016
+2026-11-30 18:14:57 QPSK + Manchester Eb/N0=  7.0 dB erros=   3203 BER=8.008e-04 teorica=7.727e-04 invalidos=99569
+2026-11-30 18:14:57 QPSK + Manchester Eb/N0=  7.5 dB erros=   1576 BER=3.940e-04 teorica=3.988e-04 invalidos=69993
+2026-11-30 18:14:57 QPSK + Manchester Eb/N0=  8.0 dB erros=    803 BER=2.008e-04 teorica=1.909e-04 invalidos=48097
+2026-11-30 18:14:57 QPSK + Manchester Eb/N0=  8.5 dB erros=    324 BER=8.100e-05 teorica=8.400e-05 invalidos=30919
+2026-11-30 18:14:57 QPSK + Manchester Eb/N0=  9.0 dB erros=    139 BER=3.475e-05 teorica=3.363e-05 invalidos=19325
+2026-11-30 18:14:57 QPSK + Manchester Eb/N0=  9.5 dB erros=     67 BER=1.675e-05 teorica=1.211e-05 invalidos=11460
+2026-11-30 18:14:57 QPSK + Manchester Eb/N0= 10.0 dB erros=     14 BER=3.500e-06 teorica=3.872e-06 invalidos=6244
+2026-11-30 18:14:58 QPSK + Manchester Eb/N0= 10.5 dB erros=      2 BER=5.000e-07 teorica=1.084e-06 invalidos=3290
+2026-11-30 18:14:58 QPSK + Manchester Eb/N0= 11.0 dB erros=      2 BER=5.000e-07 teorica=2.613e-07 invalidos=1550
+2026-11-30 18:14:58 QPSK + Manchester Eb/N0= 11.5 dB erros=      0 BER=0.000e+00 teorica=5.329e-08 invalidos=690
+2026-11-30 18:14:58 QPSK + Manchester Eb/N0= 12.0 dB erros=      0 BER=0.000e+00 teorica=9.006e-09 invalidos=290
+2026-11-30 18:14:59 tempo total 9.0 s
