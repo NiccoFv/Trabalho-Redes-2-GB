@@ -84,7 +84,7 @@ def cmd_demo(args):
     etapa(1, "Fonte: texto ASCII -> bits (8 por caractere)",
           f"Mensagem : {args.mensagem}",
           f"Bits     : {mostra_bits(bits)}  ({len(bits)} bits)")
-    regra = "Manchester (0 -> 10, 1 -> 01)" if man else "nenhuma, NRZ (bit vai direto)"
+    regra = "Manchester (0 -> 10, 1 -> 01)" if man else "nenhuma (bit vai direto)"
     etapa(2, f"Codificação de linha: {regra}",
           f"Chips    : {mostra_bits(chips)}  ({len(chips)} chips)")
     etapa(3, f"Modulação: {esquema.upper()} ({BITS_POR_SIMBOLO[esquema]} chip(s) por símbolo)",
@@ -97,7 +97,7 @@ def cmd_demo(args):
               f"Bits     : {mostra_bits(bits_rx)}",
               f"Pares inválidos (00 ou 11): {invalidos}")
     else:
-        etapa(6, "Decodificação: NRZ, chip = bit", f"Bits     : {mostra_bits(bits_rx)}")
+        etapa(6, "Decodificação: sem codificação", f"Bits     : {mostra_bits(bits_rx)}")
     etapa(7, "Resultado",
           f"Enviada  : {args.mensagem}",
           f"Recebida : {bits_para_texto(bits_rx)}",
@@ -133,7 +133,7 @@ def cmd_curvas(args):
             snr = float(snr)
             _, erros, invalidos, _ = transmitir(bits, esquema, man, snr, rng)
             ber[snr] = erros / args.bits
-            dados.append({"modulacao": esquema, "linha": "manchester" if man else "nrz",
+            dados.append({"modulacao": esquema, "linha": "manchester" if man else "nenhuma",
                           "ebn0_db": snr, "bits": args.bits, "erros": erros, "ber": ber[snr],
                           "ber_teorica": ber_teorica(snr), "pares_invalidos": invalidos})
             log.info("%-17s Eb/N0=%5.1f dB erros=%7d BER=%.3e teorica=%.3e invalidos=%d",
@@ -167,7 +167,7 @@ def graficos(dados, args):
         fig, ax = plt.subplots(figsize=(8, 5.5))
         for esquema, man in CADEIAS:
             pts = [d for d in dados if d["modulacao"] == esquema
-                   and d["linha"] == ("manchester" if man else "nrz")]
+                   and d["linha"] == ("manchester" if man else "nenhuma")]
             desloc = 10 * math.log10(bits_info_por_simbolo(esquema, man)) if es_n0 else 0
             com_erro = [d for d in pts if d["erros"] > 0]  # zero nao aparece em escala log
             ax.semilogy([d["ebn0_db"] + desloc for d in com_erro], [d["ber"] for d in com_erro],
@@ -188,20 +188,18 @@ def graficos(dados, args):
         fig.savefig(PASTA / arquivo, dpi=120)
         plt.close(fig)
 
-    # forma de onda NRZ x Manchester do primeiro caractere
+    # forma de onda manchester do primeiro caractere
     bits = texto_para_bits(args.mensagem[0])
-    ondas = [("NRZ", 2.0 * bits - 1, 1), ("Manchester", 2.0 * manchester_codificar(bits) - 1, 2)]
-    fig, eixos = plt.subplots(2, 1, figsize=(9, 4.5), sharex=True)
-    for ax, (rotulo, niveis, por_bit) in zip(eixos, ondas):
-        t = np.arange(len(niveis) + 1) / por_bit
-        ax.step(t, np.append(niveis, niveis[-1]), where="post", lw=2)
-        ax.set(ylabel=rotulo, ylim=(-1.5, 1.6), yticks=[-1, 1])
-        ax.set_xticks(np.arange(len(bits) + 1))
-        ax.grid(alpha=0.3)
+    niveis = 2.0 * manchester_codificar(bits) - 1
+    t = np.arange(len(niveis) + 1) / 2
+    fig, ax = plt.subplots(figsize=(9, 4.5))
+    ax.step(t, np.append(niveis, niveis[-1]), where="post", lw=2)
+    ax.set(title=f"caractere {args.mensagem[0]!r} (ASCII {ord(args.mensagem[0])})",
+           xlabel="tempo (períodos de bit)", ylabel="Manchester", ylim=(-1.5, 1.6), yticks=[-1, 1])
+    ax.set_xticks(np.arange(len(bits) + 1))
+    ax.grid(alpha=0.3)
     for i, b in enumerate(bits):
-        eixos[0].text(i + 0.5, 1.2, str(b), ha="center")
-    eixos[0].set_title(f"caractere {args.mensagem[0]!r} (ASCII {ord(args.mensagem[0])})")
-    eixos[-1].set_xlabel("tempo (períodos de bit)")
+        ax.text(i + 0.5, 1.2, str(b), ha="center")
     fig.tight_layout()
     fig.savefig(PASTA / "formas_de_onda.png", dpi=120)
     plt.close(fig)
@@ -233,8 +231,8 @@ def main():
     demo = sub.add_parser("demo", help="manda uma mensagem e mostra cada etapa")
     demo.add_argument("--mensagem", default=MENSAGEM_PADRAO, help="texto ASCII")
     demo.add_argument("--modulacao", choices=["bpsk", "qpsk"], default="qpsk")
-    demo.add_argument("--linha", choices=["nrz", "manchester"], default="nrz",
-                      help="nrz = sem codificação")
+    demo.add_argument("--linha", choices=["nenhuma", "manchester"], default="nenhuma",
+                      help="nenhuma = sem codificação")
     demo.add_argument("--snr", type=float, default=6.0, help="Eb/N0 em dB")
     demo.add_argument("--seed", type=int, default=1)
     demo.add_argument("--pausa", action="store_true", help="espera Enter entre as etapas")

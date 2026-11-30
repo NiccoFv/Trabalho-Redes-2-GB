@@ -46,7 +46,7 @@ python simulador.py demo --mensagem "Redes de Computadores" --linha manchester -
 |---|---|---|
 | `--mensagem` | texto ASCII | frase de exemplo |
 | `--modulacao` | `bpsk`, `qpsk` | `qpsk` |
-| `--linha` | `nrz` (sem codificação), `manchester` | `nrz` |
+| `--linha` | `nenhuma` (sem codificação), `manchester` | `nenhuma` |
 | `--snr` | Eb/N0 em dB | `6` |
 | `--seed` | semente do ruído | `1` |
 | `--pausa` | espera Enter entre as etapas | desligado |
@@ -82,7 +82,7 @@ Parâmetros: `--snr-min` (0), `--snr-max` (12), `--passo` (1), `--bits` (1000000
 
 **Fonte.** Cada caractere vira 8 bits (`'R'` = 82 = `01010010`). Caractere fora do ASCII (ç, ã) é recusado. Na volta, byte que chegou estragado e não dá pra imprimir aparece como `?`.
 
-**Manchester** (IEEE 802.3). Bit 0 vira `10` e bit 1 vira `01`, então sempre tem uma transição no meio do bit. Isso ajuda no sincronismo do relógio e tira a componente DC, mas cada bit ocupa 2 chips e a banda dobra. A cadeia "NRZ" é a referência sem codificação, o bit vai direto pro modulador.
+**Manchester** (IEEE 802.3). Bit 0 vira `10` e bit 1 vira `01`, então sempre tem uma transição no meio do bit. Isso ajuda no sincronismo do relógio e tira a componente DC, mas cada bit ocupa 2 chips e a banda dobra. Sem codificação de linha, o bit vai direto pro modulador.
 
 ![formas de onda](resultados/formas_de_onda.png)
 
