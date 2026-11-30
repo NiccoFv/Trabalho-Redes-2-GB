@@ -152,3 +152,9 @@ Considerando pulso ideal de Nyquist (banda = taxa de símbolos), a eficiência �
 
 - Com a mesma Eb/N0, BPSK e QPSK ficaram com BER parecida. Sem Manchester, o QPSK leva o dobro de bits na mesma banda e foi o mais eficiente dos quatro esquemas.
 - Com Manchester, comparar os dois chips manteve a BER por bit perto da curva sem codificação. Em 6 dB, o BPSK + Manchester teve uns 179 mil pares inválidos e 9,7 mil bits errados. Mesmo quando os dois chips caem do mesmo lado do zero, a comparação entre eles ainda pode recuperar o bit certo.
+
+## Vídeo
+
+O vídeo mostra o modo `demo` e roda `curvas` com os parâmetros padrão. Os arquivos acima são da rodada maior descrita neste README.
+
+[Demonstração do simulador no YouTube](https://youtu.be/y8Xxt-N2HHc)
